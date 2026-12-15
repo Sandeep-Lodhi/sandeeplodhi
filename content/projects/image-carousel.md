@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Image Carousel'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/image-crousel'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/image-crousel'
 external: ''
 tech:
   - React

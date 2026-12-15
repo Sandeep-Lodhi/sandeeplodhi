@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Virtualized List'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/virtuallizelist'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/virtuallizelist'
 external: ''
 tech:
   - React

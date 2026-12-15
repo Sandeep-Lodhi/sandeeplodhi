@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'OTP Input'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/otp'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/otp'
 external: ''
 tech:
   - React

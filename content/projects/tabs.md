@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Tabs Component'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/tabs'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/tabs'
 external: ''
 tech:
   - React

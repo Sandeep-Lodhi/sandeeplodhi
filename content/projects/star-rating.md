@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Star Rating'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/star-rating'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/star-rating'
 external: ''
 tech:
   - React

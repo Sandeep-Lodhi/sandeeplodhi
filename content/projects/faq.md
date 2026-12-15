@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'FAQ Component'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/faq'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/faq'
 external: ''
 tech:
   - React

@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Nested Comments'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/nested-comments'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/nested-comments'
 external: ''
 tech:
   - React

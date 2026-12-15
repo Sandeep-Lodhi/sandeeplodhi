@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Pagination Component'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/pagination'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/pagination'
 external: ''
 tech:
   - React

@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Countdown Timer'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/count-down-timer'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/count-down-timer'
 external: ''
 tech:
   - React

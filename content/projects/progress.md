@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Progress Indicator'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/progress'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/progress'
 external: ''
 tech:
   - React

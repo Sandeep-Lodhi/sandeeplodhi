@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Calendar Day View'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/calender-day-view'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/calender-day-view'
 external: ''
 tech:
   - React

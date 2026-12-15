@@ -3,7 +3,7 @@ date: '2'
 title: 'Nosotrus'
 cover: 'nosotrus.png'
 github: ''
-external: 'https://develop.nosotrosonline.com/'
+external: ''
 tech:
   - Node.js
   - Serverless Framework

@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Memory Game'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/memory-game'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/memory-game'
 external: ''
 tech:
   - React

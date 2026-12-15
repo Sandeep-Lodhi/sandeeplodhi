@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Todo Application'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/todo-app'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/todo-app'
 external: ''
 tech:
   - React

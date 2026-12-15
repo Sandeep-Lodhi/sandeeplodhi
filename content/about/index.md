@@ -14,10 +14,10 @@ skills:
 
 from Delhi, India — a city full of energy, culture, and innovation!
 
-I’m a passionate and versatile Full Stack (MERN) Developer with around 3 years of hands-on experience in building robust, scalable, and user-friendly web applications. I love turning creative ideas into real-world digital solutions that make a difference.
+I’m a Node.js backend developer with almost 4 years of hands-on experience. I build REST APIs, background jobs and reporting systems, and I enjoy working close to the database: query tuning, indexing and caching.
 
-I’m a self-motivated learner who enjoys exploring modern technologies, writing clean and efficient code, and continuously improving both my technical and problem-solving skills.
+Today I work as a Senior MERN Stack Developer with a backend focus at a healthcare company in Delhi. I moved a legacy ASP.NET appointment system to Node.js, Express and React on SQL Server, and built a reporting platform with 45+ reports over more than 50 million rows.
 
-I specialize in crafting beautiful frontends using React.js, Next.js, Tailwind CSS, and developing powerful backends with Node.js, Express.js, MongoDB, and MySQL. My goal is to deliver smooth, secure, and high-performing applications that bring real value to users and businesses alike.
+My main tools are Node.js, Express.js, NestJS and TypeScript, with SQL Server, PostgreSQL, MongoDB and Redis, plus Docker and AWS. On the frontend I work with React.js and Next.js.
 
 Here are a few of the other activities that I love to do!

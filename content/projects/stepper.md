@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Stepper Component'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/stepper'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/stepper'
 external: ''
 tech:
   - React

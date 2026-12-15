@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Infinite Scroll'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/infinite-scroll'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/infinite-scroll'
 external: ''
 tech:
   - React

@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Typeahead Search'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/typeahead'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/typeahead'
 external: ''
 tech:
   - React

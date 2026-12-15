@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Interactive Shape'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/intractice-shape'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/intractice-shape'
 external: ''
 tech:
   - React

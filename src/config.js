@@ -1,13 +1,13 @@
 module.exports = {
   siteTitle: 'Sandeep Lodhi',
   siteDescription:
-    'Sandeep Lodhi is an incoming Software Developer, based in India, who loves learning new things and helping tech beginners.',
+    'Sandeep Lodhi is a Node.js backend developer from Delhi, India, with almost 4 years of experience in REST APIs, databases and performance.',
   siteKeywords:
-    'Sandeep Lodhi, Yashita, Namdeo, yashitanamdeo, software engineer, web developer, javascript, python, java, svvv, indore',
-  siteUrl: 'https://Sandeep-Lodhi.github.io/sandeeplodhi',
+    'Sandeep Lodhi, Node.js developer, backend developer, Express.js, NestJS, TypeScript, MongoDB, SQL Server, MERN stack, Delhi',
+  siteUrl: 'https://sandeeplodhi-portfolio.netlify.app',
   siteLanguage: 'en_US',
-  googleAnalyticsID: 'UA-45666519-2',
-  googleVerification: 'DCl7VAf9tcz6eD9gb67NfkNnJ1PKRNcg8qQiwpbx9Lk',
+  googleAnalyticsID: 'UA-000000-0',
+  googleVerification: '',
   name: 'Sandeep Lodhi',
   location: 'Delhi, India',
   email: 'officialsandeeplodhi@gmail.com',
@@ -20,7 +20,7 @@ module.exports = {
     },
     {
       name: 'Linkedin',
-      url: 'https://www.linkedin.com/in/sandeep-lodhi-30293620b',
+      url: 'https://www.linkedin.com/in/sandeeplodhi',
     },
     {
       name: 'Codepen',

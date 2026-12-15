@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Accordion Component'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/accordian'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/accordian'
 external: ''
 tech:
   - React

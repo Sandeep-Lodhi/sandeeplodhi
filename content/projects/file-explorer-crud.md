@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'File Explorer CRUD'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/file-explorer-crud'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/file-explorer-crud'
 external: ''
 tech:
   - React

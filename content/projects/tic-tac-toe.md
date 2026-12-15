@@ -1,7 +1,7 @@
 ---
 date: '2025-10-29'
 title: 'Tic Tac Toe'
-github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/tic-tac-toe'
+github: 'https://github.com/Sandeep-Lodhi/mern-system-design-practice/tree/main/tic-tac-toe'
 external: ''
 tech:
   - React
