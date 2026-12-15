@@ -1,10 +1,10 @@
 ---
-date: '2025-08-01'
+date: '2025-11-01'
 title: 'Backend Developer'
 company: 'Atiya'
 # Atiya Healthcare Pvt. Ltd.
 location: 'Karol Bagh, New Delhi'
-range: 'Aug 2025 - Present'
+range: 'Nov 2025 - Present'
 url: 'https://atiyaherbs.com/'
 ---
 

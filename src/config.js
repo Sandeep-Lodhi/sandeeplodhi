@@ -18,7 +18,7 @@ module.exports = {
     },
     {
       name: 'Linkedin',
-      url: 'https://www.linkedin.com/in/sandeep-lodhi-30293620b',
+      url: 'https://www.linkedin.com/in/sandeeplodhi',
     },
     {
       name: 'LeetCode',
