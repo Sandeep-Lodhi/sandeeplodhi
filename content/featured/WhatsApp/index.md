@@ -3,7 +3,7 @@ date: '94'
 title: 'WhatsApp Automation Platform'
 cover: 'whatsapp-automation.png'
 github: ''
-external: 'http://whatsapp.atiyaherbs.com'
+external: ''
 tech:
   - Node.js
   - Express.js

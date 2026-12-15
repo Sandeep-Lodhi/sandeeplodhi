@@ -1,6 +1,6 @@
 ---
 date: '2025-11-01'
-title: 'Backend Developer'
+title: 'Senior MERN Stack Developer'
 company: 'Atiya'
 # Atiya Healthcare Pvt. Ltd.
 location: 'Karol Bagh, New Delhi'
@@ -8,16 +8,16 @@ range: 'Nov 2025 - Present'
 url: 'https://atiyaherbs.com/'
 ---
 
-- Built the backend for a WhatsApp Automation Platform and a Hospital Appointment CRM.
+- Backend-focused role at a healthcare company with a large call centre.
 
-- Developed REST APIs for scheduling, patient records, campaigns and call history.
+- Moved a legacy ASP.NET appointment and patient system to Node.js, Express and React on SQL Server: 47 API modules over 460+ tables.
 
-- Integrated Exotel WhatsApp APIs for automated messaging.
+- Built a reporting platform with 45+ reports over tables of 50 million+ rows, using read models and caching.
 
-- Built the WebRTC session backend for doctor–patient video calls.
+- Cut a critical report query from 92 seconds to about 300 ms, and a patient call-history lookup from about 2 minutes to milliseconds with a 3-tier cache.
 
-- Implemented JWT auth, role-based access control and request validation.
+- Built a real-time WhatsApp inbox with Exotel webhooks, MongoDB and Socket.IO.
 
-- Optimized MongoDB queries and APIs, cutting processing time by 30%.
+- Implemented JWT and OTP sign-in with role-based access control.
 
-- Deployed to production on IIS/IISNode behind Cloudflare.
+- Deployed and operated the applications on Windows IIS (iisnode) and Cloudways (PM2).
