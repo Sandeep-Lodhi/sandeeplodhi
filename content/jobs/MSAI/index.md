@@ -1,13 +1,14 @@
 ---
 date: '2023-08-01'
-title: 'MERN Stack Developer'
-company: 'MSAI'
-# B MSAI Research Labs Private Limited
+title: 'MERN Full Stack Developer'
+company: 'AB MSAI'
+# AB MSAI Research Labs Private Limited
 location: 'Pashchim Vihar, New Delhi'
 range: 'Aug 2023 - Oct 2024'
 url: 'https://www.msai.in/'
 ---
 
-- Artificial Intelligence Solutions Provider.
-- Developed a MERN-based website for Thepnac.com, mirroring the functionality of the Creote theme.
-- Implemented responsive design for the OD project, ensuring optimal user experience across all devices.
+- Designed, built and deployed full-stack web applications with Node.js, Express, React and MongoDB for clients in India and the USA.
+- Built ThePNAC.com alone, front end and back end, and deployed it on the company server with Nginx and PM2.
+- Led a team of 11 developers on OD Cars, a service platform for car owners, for a US client.
+- Built a mobile registration and tracking platform with secure sign-in and user verification.
