@@ -71,9 +71,11 @@ const StyledTechList = styled.ul`
   z-index: 2;
   display: flex;
   flex-wrap: wrap;
-  padding: 0;
+  /* the text column shares one grid column with the image: keep tags off it */
+  padding: 0 18% 0 0;
   margin: 25px 0 10px;
   list-style: none;
+  ${media.thone`padding: 0;`};
 
   li {
     font-family: ${fonts.SFMono};
@@ -183,6 +185,8 @@ const StyledProject = styled.div`
     }
     ${StyledTechList} {
       justify-content: flex-end;
+      padding: 0 0 0 18%;
+      ${media.thone`padding: 0;`};
       li {
         margin-left: ${theme.margin};
         margin-right: 0;

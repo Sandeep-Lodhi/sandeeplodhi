@@ -1,23 +1,19 @@
 ---
 date: '995'
 title: 'Likho AI'
-cover: 'likho.png'
+cover: 'likho-architecture.png'
 github: 'https://github.com/likho-ai'
 external: ''
 tech:
   - Node.js
   - NestJS
   - Python
-  - LLM (OpenAI, Claude, Ollama)
+  - LLM
+  - OpenAI
   - Whisper
-  - Go
   - gRPC
-  - NATS
   - PostgreSQL
-  - MongoDB
-  - ClickHouse
   - Docker
-  - React
 showInProjects: true
 ---
 
