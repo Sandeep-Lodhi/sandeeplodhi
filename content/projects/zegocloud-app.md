@@ -1,7 +1,7 @@
 ---
 date: '2025-12-19'
 title: 'Zegocloud App'
-github: 'https://github.com/Sandeep-Lodhi/zegocloud-app'
+github: ''
 external: 'https://zegocloud-app.vercel.app/'
 tech:
   - Node.js

@@ -1,24 +1,26 @@
 ---
-date: '95'
-title: 'Likho'
+date: '995'
+title: 'Likho AI'
 cover: 'likho.png'
 github: 'https://github.com/likho-ai'
 external: ''
 tech:
+  - Node.js
   - NestJS
-  - Go
   - Python
+  - LLM (OpenAI, Claude, Ollama)
+  - Whisper
+  - Go
   - gRPC
   - NATS
   - PostgreSQL
   - MongoDB
   - ClickHouse
-  - Meilisearch
-  - Kubernetes
+  - Docker
   - React
 showInProjects: true
 ---
 
-Turns Hindi, Urdu and English call recordings into text a team can read, search and correct, with every line kept in both the spoken script and Hinglish.
-A language model summarises each call, reads the customer's mood and pre-fills the auditor's form, with analytics on top.
-Built as microservices with a dialer connector that pulls calls from Ameyo and writes transcripts back to the CRM.
+Turns Hindi, Urdu and English call recordings into text a team can read, search and correct, with Whisper or OpenAI speech-to-text.
+An LLM (OpenAI, Claude or a local model) summarises each call, reads the customer's mood and pre-fills the auditor's form; every answer is checked before it is stored.
+Designed and built alone as 9 microservices in Node.js (NestJS), Python and Go. Internal, in development.
