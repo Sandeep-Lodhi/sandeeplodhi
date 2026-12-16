@@ -1,9 +1,9 @@
 module.exports = {
   siteTitle: 'Sandeep Lodhi',
   siteDescription:
-    'Sandeep Lodhi is a Backend Engineer based in New Delhi, India, with 4 years of experience building production Node.js and TypeScript services, APIs and AI integrations.',
+    'Sandeep Lodhi is a Node.js Backend Developer and AI Engineer based in New Delhi, India, with almost 4 years of experience building Node.js, TypeScript and Python services, APIs and AI systems.',
   siteKeywords:
-    'Sandeep Lodhi, backend engineer, backend developer, Node.js, TypeScript, Express.js, NestJS, REST API, PostgreSQL, MongoDB, Redis, AWS, AI engineering, New Delhi',
+    'Sandeep Lodhi, AI engineer, backend developer, software developer, Python, Node.js, TypeScript, Express.js, NestJS, REST API, PostgreSQL, MongoDB, Redis, AWS, AI engineering, New Delhi',
   siteUrl: 'https://sandeeplodhi-portfolio.netlify.app',
   siteLanguage: 'en_US',
   name: 'Sandeep Lodhi',
@@ -58,6 +58,8 @@ module.exports = {
             'TypeScript',
             'Express.js',
             'NestJS',
+            'Python',
+            'React.js',
             'PostgreSQL',
             'MySQL',
             'MongoDB',
@@ -77,7 +79,11 @@ module.exports = {
       items: [
         {
           list: [
+            'Python',
             'OpenAI API',
+            'Claude API',
+            'Ollama (local models)',
+            'Whisper Speech-to-Text',
             'LLM Integration',
             'Prompt Engineering',
             'Function Calling',
@@ -89,6 +95,7 @@ module.exports = {
             'LangChain',
             'LangGraph',
             'LLM Evaluation',
+            'Speech Model Evaluation (WER / CER)',
             'AI Application Development',
           ],
         },
@@ -99,9 +106,10 @@ module.exports = {
       items: [
         {
           label: 'Languages & Frameworks',
-          list: ['Node.js', 'Express.js', 'Next.js', 'Medusa.js'],
+          list: ['Node.js', 'Express.js', 'NestJS', 'Python', 'Next.js', 'Medusa.js'],
         },
-        { label: 'Routing & APIs', list: ['AWS Lambda', 'Swagger (OpenAPI)', 'Redoc', 'TRPC'] },
+        { label: 'Familiar with', list: ['Java', 'Spring Boot', 'FastAPI'] },
+        { label: 'Routing & APIs', list: ['GraphQL', 'gRPC', 'AWS Lambda', 'Swagger (OpenAPI)', 'Redoc', 'TRPC'] },
         { label: 'Authentication & Data Handling', list: ['JSON', 'AJAX', 'ES6'] },
       ],
     },
@@ -129,7 +137,19 @@ module.exports = {
         },
         {
           label: 'Libraries & Tools',
-          list: ['React.js', 'Redux', 'Redux Toolkit', 'GSAP', 'jQuery'],
+          list: [
+            'React.js',
+            'Next.js',
+            'Redux',
+            'Redux Toolkit',
+            'React Router',
+            'TanStack Query',
+            'React Hook Form',
+            'Module Federation',
+            'Vite',
+            'GSAP',
+            'jQuery',
+          ],
         },
         {
           label: 'UI Frameworks',
